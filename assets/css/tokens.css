@@ -1,0 +1,168 @@
+/* Despacho — tokens das Variables do Figma. Tema: data-theme="claro|escuro". */
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Archivo+Narrow:wght@700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  /* Primitivas */
+  --dp-pista-branco: #ffffff;
+  --dp-pista-concreto: #f1f2f3;
+  --dp-pista-poeira: #dadde0;
+  --dp-pista-cimento: #80878f;
+  --dp-pista-chumbo: #565d66;
+  --dp-pista-piche: #3a4047;
+  --dp-pista-grafite: #24282d;
+  --dp-pista-asfalto: #16181b;
+  --dp-pista-breu: #0e1012;
+  --dp-sinal-faixa: #ffc629;
+  --dp-sinal-faixa-funda: #e8ae00;
+  --dp-sinal-verde: #167a43;
+  --dp-sinal-vermelho: #d2382c;
+  --dp-sinal-vermelho-funda: #a92a20;
+  --dp-sinal-azul: #2b66d9;
+  --dp-noite-verde: #5bd08d;
+  --dp-noite-vermelho: #ff8176;
+  --dp-noite-azul: #86adff;
+  --dp-alfa-faixa-18: rgba(255, 198, 41, 0.18);
+  --dp-alfa-verde-12: rgba(27, 138, 76, 0.12);
+  --dp-alfa-vermelho-12: rgba(210, 56, 44, 0.12);
+  --dp-alfa-azul-12: rgba(43, 102, 217, 0.12);
+  --dp-alfa-verde-20: rgba(91, 208, 141, 0.2);
+  --dp-alfa-vermelho-20: rgba(255, 129, 118, 0.2);
+  --dp-alfa-azul-20: rgba(134, 173, 255, 0.2);
+
+  /* Espaçamento (grade de 8; 4 é meio passo) */
+  --dp-spacing-4: 4px;
+  --dp-spacing-8: 8px;
+  --dp-spacing-16: 16px;
+  --dp-spacing-24: 24px;
+  --dp-spacing-32: 32px;
+  --dp-spacing-40: 40px;
+  --dp-spacing-48: 48px;
+  --dp-spacing-64: 64px;
+  --dp-spacing-80: 80px;
+
+  /* Raio: quase sem curva */
+  --dp-radius-sm: 4px;
+  --dp-radius-xl: 8px;
+  --dp-radius-full: 999px;
+
+  --dp-font: "Archivo", system-ui, sans-serif;
+  --dp-font-kpi: "Archivo Narrow", "Archivo", sans-serif;
+  --dp-font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --dp-dur: 160ms;
+}
+
+:root, [data-theme="claro"] {
+  color-scheme: light;
+  --dp-bg-canvas: var(--dp-pista-concreto);
+  --dp-bg-surface: var(--dp-pista-branco);
+  --dp-bg-subtle: var(--dp-pista-concreto);
+  --dp-bg-muted: var(--dp-pista-poeira);
+  --dp-bg-brand: var(--dp-sinal-faixa);
+  --dp-bg-brand-hover: var(--dp-sinal-faixa-funda);
+  --dp-bg-brand-subtle: var(--dp-alfa-faixa-18);
+  --dp-bg-inverse: var(--dp-pista-asfalto);
+  --dp-bg-sidebar: var(--dp-pista-asfalto);
+  --dp-bg-sidebar-active: var(--dp-pista-grafite);
+  --dp-bg-row-hover: var(--dp-pista-concreto);
+  --dp-bg-row-selected: var(--dp-alfa-faixa-18);
+  --dp-bg-disabled: var(--dp-pista-concreto);
+  --dp-bg-danger: var(--dp-sinal-vermelho);
+  --dp-bg-danger-hover: var(--dp-sinal-vermelho-funda);
+  --dp-text-primary: var(--dp-pista-asfalto);
+  --dp-text-secondary: var(--dp-pista-chumbo);
+  --dp-text-disabled: var(--dp-pista-cimento);
+  --dp-text-inverse: var(--dp-pista-branco);
+  --dp-text-brand: var(--dp-pista-asfalto);
+  --dp-text-on-brand: var(--dp-pista-asfalto);
+  --dp-text-on-sidebar: var(--dp-pista-cimento);
+  --dp-text-on-sidebar-active: var(--dp-pista-branco);
+  --dp-text-on-danger: var(--dp-pista-branco);
+  --dp-border-default: var(--dp-pista-poeira);
+  --dp-border-subtle: var(--dp-pista-concreto);
+  --dp-border-strong: var(--dp-pista-cimento);
+  --dp-border-focus: var(--dp-sinal-azul);
+  --dp-border-brand: var(--dp-pista-asfalto);
+  --dp-status-success-fg: var(--dp-sinal-verde);
+  --dp-status-success-bg: var(--dp-alfa-verde-12);
+  --dp-status-success-solid: var(--dp-sinal-verde);
+  --dp-status-warning-fg: var(--dp-pista-asfalto);
+  --dp-status-warning-bg: var(--dp-alfa-faixa-18);
+  --dp-status-warning-solid: var(--dp-sinal-faixa);
+  --dp-status-danger-fg: var(--dp-sinal-vermelho);
+  --dp-status-danger-bg: var(--dp-alfa-vermelho-12);
+  --dp-status-danger-solid: var(--dp-sinal-vermelho);
+  --dp-status-info-fg: var(--dp-sinal-azul);
+  --dp-status-info-bg: var(--dp-alfa-azul-12);
+  --dp-status-info-solid: var(--dp-sinal-azul);
+  --dp-status-neutral-fg: var(--dp-pista-chumbo);
+  --dp-status-neutral-bg: var(--dp-pista-concreto);
+  --dp-status-neutral-solid: var(--dp-pista-cimento);
+  --dp-viz-1: var(--dp-pista-asfalto);
+  --dp-viz-2: var(--dp-sinal-azul);
+  --dp-viz-3: var(--dp-pista-cimento);
+  --dp-viz-4: var(--dp-sinal-vermelho);
+  --dp-viz-5: var(--dp-sinal-verde);
+  --dp-viz-6: var(--dp-pista-poeira);
+  --dp-viz-grid: var(--dp-pista-poeira);
+  --dp-viz-axis: var(--dp-pista-chumbo);
+  --dp-viz-track: var(--dp-pista-concreto);
+  --dp-sombra: 0 12px 32px -8px rgba(14, 16, 18, 0.28);
+}
+
+[data-theme="escuro"] {
+  color-scheme: dark;
+  --dp-bg-canvas: var(--dp-pista-breu);
+  --dp-bg-surface: var(--dp-pista-asfalto);
+  --dp-bg-subtle: var(--dp-pista-grafite);
+  --dp-bg-muted: var(--dp-pista-grafite);
+  --dp-bg-inverse: var(--dp-pista-concreto);
+  --dp-bg-sidebar: var(--dp-pista-breu);
+  --dp-bg-sidebar-active: var(--dp-pista-piche);
+  --dp-bg-row-hover: var(--dp-pista-grafite);
+  --dp-bg-disabled: var(--dp-pista-grafite);
+  --dp-text-primary: var(--dp-pista-concreto);
+  --dp-text-secondary: var(--dp-pista-cimento);
+  --dp-text-disabled: var(--dp-pista-chumbo);
+  --dp-text-inverse: var(--dp-pista-asfalto);
+  --dp-text-brand: var(--dp-sinal-faixa);
+  --dp-border-default: var(--dp-pista-piche);
+  --dp-border-subtle: var(--dp-pista-grafite);
+  --dp-border-focus: var(--dp-sinal-faixa);
+  --dp-border-brand: var(--dp-sinal-faixa);
+  --dp-status-success-fg: var(--dp-noite-verde);
+  --dp-status-success-bg: var(--dp-alfa-verde-20);
+  --dp-status-warning-fg: var(--dp-sinal-faixa);
+  --dp-status-danger-fg: var(--dp-noite-vermelho);
+  --dp-status-danger-bg: var(--dp-alfa-vermelho-20);
+  --dp-status-info-fg: var(--dp-noite-azul);
+  --dp-status-info-bg: var(--dp-alfa-azul-20);
+  --dp-status-neutral-fg: var(--dp-pista-cimento);
+  --dp-status-neutral-bg: var(--dp-pista-grafite);
+  --dp-status-neutral-solid: var(--dp-pista-chumbo);
+  --dp-viz-1: var(--dp-sinal-faixa);
+  --dp-viz-2: var(--dp-noite-azul);
+  --dp-viz-4: var(--dp-noite-vermelho);
+  --dp-viz-5: var(--dp-noite-verde);
+  --dp-viz-6: var(--dp-pista-piche);
+  --dp-viz-grid: var(--dp-pista-piche);
+  --dp-viz-axis: var(--dp-pista-cimento);
+  --dp-viz-track: var(--dp-pista-grafite);
+  --dp-sombra: 0 12px 32px -8px rgba(0, 0, 0, 0.6);
+}
+
+/* Tipografia */
+.t-display-l { font: 800 48px/56px var(--dp-font); letter-spacing: -0.02em; }
+.t-display-m { font: 800 40px/48px var(--dp-font); letter-spacing: -0.02em; }
+.t-h1 { font: 700 28px/36px var(--dp-font); letter-spacing: -0.01em; }
+.t-h2 { font: 700 24px/32px var(--dp-font); letter-spacing: -0.01em; }
+.t-h3 { font: 700 18px/24px var(--dp-font); }
+.t-h4 { font: 700 16px/24px var(--dp-font); }
+.t-corpo-l { font: 400 16px/24px var(--dp-font); }
+.t-corpo-m { font: 400 14px/20px var(--dp-font); }
+.t-corpo-m-forte { font: 500 14px/20px var(--dp-font); }
+.t-corpo-s { font: 400 12px/16px var(--dp-font); }
+.t-rotulo-m { font: 500 14px/20px var(--dp-font); }
+.t-rotulo-s { font: 500 12px/16px var(--dp-font); }
+.t-kpi { font: 700 40px/48px var(--dp-font-kpi); letter-spacing: -0.01em; }
+.t-dado-m { font: 500 14px/20px var(--dp-font-mono); font-variant-numeric: tabular-nums; }
+.t-dado-s { font: 400 12px/16px var(--dp-font-mono); font-variant-numeric: tabular-nums; }
