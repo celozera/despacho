@@ -333,10 +333,10 @@
       case 'tirar-regiao': S.regiao = null; linhas(); $('#chip-regiao button').focus(); break;
       case 'por-regiao': S.regiao = 'oeste'; linhas(); $('#chip-regiao button').focus(); break;
       case 'limpar-sel': S.sel.clear(); linhas(); $('#busca-entregas').focus(); break;
-      case 'massa-exportar': toast(`${cods.length} entregas exportadas em CSV.`); break;
+      case 'massa-exportar': toast(cods.length === 1 ? '1 entrega exportada em CSV.' : `${cods.length} entregas exportadas em CSV.`); break;
       case 'massa-cancelar': S.sel.clear(); mudar(cods, 'st', 'cancelada', cods.length === 1 ? `${cods[0]} cancelada.` : `${cods.length} entregas canceladas.`); break;
-      case 'massa-reatribuir': abrirPop(a, menuMotoristas(), (k) => { S.sel.clear(); mudar(cods, 'mot', k, `${cods.length} entregas reatribuídas a ${MOTORISTAS[k].nome}.`); }); break;
-      case 'massa-reagendar': abrirPop(a, menuJanelas(), (j) => { S.sel.clear(); mudar(cods, (x) => ({ jan: j, st: x.st === 'atrasada' ? 'pendente' : x.st }), null, `${cods.length} entregas reagendadas para ${j}.`); }); break;
+      case 'massa-reatribuir': abrirPop(a, menuMotoristas(), (k) => { S.sel.clear(); mudar(cods, 'mot', k, cods.length === 1 ? `${cods[0]} reatribuída a ${MOTORISTAS[k].nome}.` : `${cods.length} entregas reatribuídas a ${MOTORISTAS[k].nome}.`); }); break;
+      case 'massa-reagendar': abrirPop(a, menuJanelas(), (j) => { S.sel.clear(); mudar(cods, (x) => ({ jan: j, st: x.st === 'atrasada' ? 'pendente' : x.st }), null, cods.length === 1 ? `${cods[0]} reagendada para ${j}.` : `${cods.length} entregas reagendadas para ${j}.`); }); break;
       case 'reatribuir': { const e = E.find((x) => x.cod === a.dataset.cod); abrirPop(a, menuMotoristas(e.mot), (k) => mudar([e.cod], 'mot', k, `${e.cod} reatribuída a ${MOTORISTAS[k].nome}.`)); break; }
       case 'reagendar': { const e = E.find((x) => x.cod === a.dataset.cod); abrirPop(a, menuJanelas(), (j) => mudar([e.cod], (x) => ({ jan: j, st: x.st === 'atrasada' ? 'pendente' : x.st }), null, `${e.cod} reagendada para ${j}.`)); break; }
       case 'fechar-gaveta': fecharGaveta(); break;
