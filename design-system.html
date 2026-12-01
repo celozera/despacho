@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design system · Despacho</title>
+  <meta name="description" content="Design system do Despacho: tokens, componentes e regras de acessibilidade.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="dp-logo" href="index.html"><svg class="dp-logo__marca" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="4" fill="#ffc629"/><g fill="none" stroke="#16181b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M13 8.5 18.5 5.5 24 8.5v7l-5.5 3-5.5-3z"/><path d="M13 8.5l5.5 3 5.5-3M18.5 11.5v7"/><path d="M4 10h5M2.5 14H9M5 18h4M8 22.5h12"/></g></svg>despacho</a>
+  <nav aria-label="Páginas">
+    <a href="index.html">O projeto</a>
+    <a href="pesquisa.html">Pesquisa</a>
+    <a href="design-system.html" aria-current="page">Design system</a>
+    <a href="prototipo.html">Protótipo</a>
+  </nav>
+  <div class="controles-topo">
+    <div class="dp-segmento" role="radiogroup" aria-label="Tema"><button type="button" role="radio" data-tema="claro">Claro</button><button type="button" role="radio" data-tema="escuro">Escuro</button></div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="indice" aria-label="Seções">
+    <p>Fundamentos</p>
+    <a href="#inicio">Início</a><a href="#cor">Cor</a><a href="#tipografia">Tipografia</a><a href="#espaco">Espaço e forma</a><a href="#icones">Ícones</a>
+    <p>Componentes</p>
+    <a href="#botao">Botão</a><a href="#campo">Campo</a><a href="#selecao">Seleção e filtros</a><a href="#status">Status e avisos</a><a href="#menu">Menu, avatar e dica</a><a href="#navegacao">Navegação</a><a href="#dados">Dados</a><a href="#tabela">Tabela</a><a href="#historico">Histórico e vazio</a>
+    <p>Regras</p>
+    <a href="#acessibilidade">Acessibilidade</a>
+  </nav>
+
+  <main id="conteudo">
+    <section class="abertura" id="inicio" aria-labelledby="t-inicio">
+      <div>
+        <h1 id="t-inicio">Design system</h1>
+        <p>Painel de operação para quem passa oito horas olhando tabela. Cor só onde há sinal.</p>
+      </div>
+      <div class="numeros">
+        <div><b>5</b><span>cores de sinal</span></div>
+        <div><b>2</b><span>temas</span></div>
+        <div><b>22</b><span>componentes</span></div>
+        <div><b>48</b><span>ícones</span></div>
+      </div>
+    </section>
+
+    <section class="secao" id="cor" aria-labelledby="t-cor">
+      <header><h2 id="t-cor">Cor</h2><p>Amarelo para ação, verde, vermelho e azul para estado. O resto é asfalto e concreto.</p></header>
+      <div class="sinais" id="sinais"></div>
+      <div class="celula"><h3>Pista</h3><div class="rampa" id="rampa"></div><span class="rotulo">Clique para copiar o hex.</span></div>
+      <div class="palco" style="padding-top:24px"><div class="dp-tabela-rolagem"><table class="tabela-tokens"><thead><tr><th>Token</th><th>Claro</th><th>Escuro</th><th>Uso</th></tr></thead><tbody id="tokens"></tbody></table></div></div>
+    </section>
+
+    <section class="secao" id="tipografia" aria-labelledby="t-tipo">
+      <header><h2 id="t-tipo">Tipografia</h2><p>Archivo para ler, Archivo Narrow para números grandes e JetBrains Mono para conferir códigos e horários.</p></header>
+      <div class="palco" id="tipos"></div>
+    </section>
+
+    <section class="secao" id="espaco" aria-labelledby="t-espaco">
+      <header><h2 id="t-espaco">Espaço e forma</h2><p>Grade de 8, com 4 como meio passo. Quase sem curva e sem sombra fora de menus e gavetas.</p></header>
+      <div class="grade grade-2">
+        <div class="palco"><h3>Espaço</h3><div class="regua" id="regua"></div></div>
+        <div class="palco"><h3>Raio</h3><div class="raios"><div><i style="border-radius:0"></i>0 · tabela</div><div><i style="border-radius:4px"></i>4 · botão, card</div><div><i style="border-radius:8px"></i>8 · painel</div><div><i style="border-radius:999px;width:72px"></i>999 · selo</div></div></div>
+      </div>
+    </section>
+
+    <section class="secao" id="icones" aria-labelledby="t-icones">
+      <header><h2 id="t-icones">Ícones</h2><p>24 × 24, traço de 1,75. Clique para copiar o nome.</p></header>
+      <div class="palco"><div class="icones" id="lista-icones"></div></div>
+    </section>
+
+    <section class="secao" id="botao" aria-labelledby="t-botao">
+      <header><h2 id="t-botao">Botão</h2><p>Um primário por tela. Perigo só para o que apaga ou cancela.</p></header>
+      <div class="palco palco--canvas"><div class="matriz matriz--botoes" id="matriz-botoes"></div></div>
+      <div class="palco">
+        <h3>Na prática</h3>
+        <div class="linha-demo">
+          <button class="dp-btn" type="button" id="demo-salvar" data-icon="rota">Otimizar rota</button>
+          <button class="dp-btn dp-btn--secundario" type="button" data-icon="download">Exportar</button>
+          <button class="dp-btn dp-btn--fantasma" type="button">Limpar</button>
+          <button class="dp-icon-btn dp-icon-btn--borda" type="button" aria-label="Colunas" data-icon="colunas"></button>
+          <button class="dp-icon-btn" type="button" aria-label="Notificações" data-icon="sino"><span class="ponto"></span></button>
+        </div>
+        <div class="dp-toasts dp-toasts--local" id="toasts-botao" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="campo" aria-labelledby="t-campo">
+      <header><h2 id="t-campo">Campo</h2><p>Rótulo sempre visível. O erro diz o que fazer.</p></header>
+      <div class="palco"><div class="grade grade-2">
+        <div class="dp-campo"><label for="c1">Telefone do cliente</label><span class="dp-entrada"><input id="c1" placeholder="(11) 9 0000-0000" inputmode="tel"></span><span class="dp-campo__ajuda">O motorista liga antes de chegar.</span></div>
+        <div class="dp-campo"><label for="c2">CEP</label><span class="dp-entrada is-erro"><input id="c2" value="0540-000" aria-invalid="true" aria-describedby="c2e"></span><span class="dp-campo__erro" id="c2e" data-icon="erro" data-icon-tam="14">Use 8 números, como 05402-000.</span></div>
+        <div class="dp-campo"><label for="c3">Busca</label><label class="dp-entrada" data-icon="busca"><input id="c3" type="search" placeholder="Pedido, cliente ou motorista"><kbd class="dp-tecla">/</kbd></label></div>
+        <div class="dp-campo"><label for="c4">Centro de distribuição</label><span class="dp-entrada is-desabilitado"><input id="c4" value="CD Barra Funda" disabled></span></div>
+        <div class="dp-campo"><label for="c5">Motorista</label><span class="dp-entrada"><span class="dp-entrada__rotulo">Motorista:</span><select id="c5"><option>Todos</option><option>Ana Lima</option><option>João Silva</option><option>Rafael Costa</option></select><svg class="dp-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></div>
+      </div></div>
+    </section>
+
+    <section class="secao" id="selecao" aria-labelledby="t-selecao">
+      <header><h2 id="t-selecao">Seleção e filtros</h2></header>
+      <div class="palco">
+        <div class="linha-demo" id="demo-checks"></div>
+        <div class="linha-demo" id="demo-chips"></div>
+        <div class="dp-abas" role="tablist" aria-label="Exemplo de abas" id="demo-abas"></div>
+        <div class="linha-demo"><div class="dp-segmento" role="radiogroup" aria-label="Período" id="demo-periodo"></div></div>
+      </div>
+    </section>
+
+    <section class="secao" id="status" aria-labelledby="t-status">
+      <header><h2 id="t-status">Status e avisos</h2><p>Todo status tem texto e ponto. Cor sozinha não basta.</p></header>
+      <div class="palco">
+        <div class="linha-demo" id="demo-selos"></div>
+        <div class="grade grade-2" id="demo-avisos"></div>
+        <div class="linha-demo"><button class="dp-btn dp-btn--secundario" type="button" id="demo-toast">Mostrar toast</button></div>
+        <div class="dp-toasts dp-toasts--local" id="toasts-status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="menu" aria-labelledby="t-menu">
+      <header><h2 id="t-menu">Menu, avatar e dica</h2></header>
+      <div class="palco palco--canvas"><div class="linha-demo" style="align-items:flex-start;gap:32px">
+        <div class="dp-menu" role="menu" aria-label="Exemplo de menu" id="demo-menu"></div>
+        <div class="celula"><div class="linha-demo"><span class="dp-avatar dp-avatar--p">JS</span><span class="dp-avatar">JS</span><span class="dp-avatar dp-avatar--g">JS</span></div><span class="rotulo">24 · 32 · 40</span></div>
+        <div class="celula"><span class="dp-dica"><b>Seg, 28 de setembro</b>88,4% no prazo · chuva forte</span></div>
+      </div></div>
+    </section>
+
+    <section class="secao" id="navegacao" aria-labelledby="t-nav">
+      <header><h2 id="t-nav">Navegação</h2></header>
+      <div class="grade grade-2">
+        <div class="dp-lateral" style="border-radius:var(--dp-radius-sm)" id="demo-lateral"></div>
+        <div class="palco"><h3>Paginação</h3><div class="dp-paginacao" style="border:0;padding:0"><span>Mostrando 1–25 de 1.284</span><div class="dp-paginacao__nums" id="demo-pag"></div></div></div>
+      </div>
+    </section>
+
+    <section class="secao" id="dados" aria-labelledby="t-dados">
+      <header><h2 id="t-dados">Dados</h2><p>Número grande em Archivo Narrow. Variação sempre com seta, sinal e comparação.</p></header>
+      <div class="grade grade-3" id="demo-kpis"></div>
+      <div class="palco"><h3>Barra de capacidade</h3><div class="grade grade-3" id="demo-cap"></div></div>
+    </section>
+
+    <section class="secao" id="tabela" aria-labelledby="t-tabela">
+      <header><h2 id="t-tabela">Tabela</h2><p>Linha de 56, código em mono, valor alinhado à direita. Clique para selecionar e ordenar.</p></header>
+      <div class="dp-tabela-caixa"><div class="dp-tabela-rolagem"><table class="dp-tabela" id="demo-tabela"></table></div></div>
+    </section>
+
+    <section class="secao" id="historico" aria-labelledby="t-hist">
+      <header><h2 id="t-hist">Histórico e estado vazio</h2></header>
+      <div class="grade grade-2">
+        <div class="palco"><ol class="dp-linha-tempo" id="demo-tempo"></ol></div>
+        <div class="palco"><div class="dp-vazio"><span class="dp-vazio__icone" data-icon="busca" data-icon-tam="24"></span><b>Nenhuma entrega encontrada</b><p>Mude a busca ou os filtros.</p><button class="dp-btn dp-btn--secundario" type="button">Limpar filtros</button></div></div>
+      </div>
+    </section>
+
+    <section class="secao" id="acessibilidade" aria-labelledby="t-a11y">
+      <header><h2 id="t-a11y">Acessibilidade</h2></header>
+      <div class="regras">
+        <div class="regra"><b>Contraste de texto</b><span>4,5:1 no mínimo. Chumbo sobre branco dá 6,7:1.</span><small>WCAG 2.2 · 1.4.3</small></div>
+        <div class="regra"><b>Borda e foco</b><span>3:1 contra o fundo. Foco azul no claro e amarelo no escuro, com folga de 2 px.</span><small>WCAG 2.2 · 1.4.11 · 2.4.7</small></div>
+        <div class="regra"><b>Cor não basta</b><span>Status com ponto e texto. Gráfico com rótulo de valor.</span><small>WCAG 2.2 · 1.4.1</small></div>
+        <div class="regra"><b>Alvo de clique</b><span>32 × 32 no desktop; a área do checkbox vai além do quadrado.</span><small>WCAG 2.2 · 2.5.8</small></div>
+        <div class="regra"><b>Teclado</b><span>/ abre a busca, Esc fecha gaveta e menu, setas percorrem o gráfico.</span><small>WCAG 2.2 · 2.1.1</small></div>
+        <div class="regra"><b>Desfazer</b><span>Cancelar e reatribuir mostram toast com Desfazer por 6 s.</span><small>WCAG 2.2 · 3.3.4</small></div>
+      </div>
+    </section>
+  </main>
+</div>
+<footer class="rodape">Despacho é um produto fictício, criado para estudo de portfólio.</footer>
+<div class="dp-toasts" id="toasts" aria-live="polite"></div>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/comum.js"></script>
+<script src="assets/js/ds.js"></script>
+</body>
+</html>

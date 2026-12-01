@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Protótipo · Despacho</title>
+  <meta name="description" content="Protótipo navegável do Despacho: painel, entregas e relatórios.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="app" id="app">
+  <nav class="dp-lateral" aria-label="Menu principal">
+    <a class="dp-logo dp-logo--invertido" href="index.html" aria-label="Despacho, voltar ao projeto">
+      <svg class="dp-logo__marca" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="4" fill="#ffc629"/><g fill="none" stroke="#16181b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M13 8.5 18.5 5.5 24 8.5v7l-5.5 3-5.5-3z"/><path d="M13 8.5l5.5 3 5.5-3M18.5 11.5v7"/><path d="M4 10h5M2.5 14H9M5 18h4M8 22.5h12"/></g></svg>
+      despacho
+    </a>
+    <p class="dp-lateral__secao">Operação</p>
+    <a class="dp-item" href="#painel" data-vista="painel" data-icon="painel"><span>Painel</span></a>
+    <a class="dp-item" href="#entregas" data-vista="entregas" data-icon="caixa"><span>Entregas</span><b id="cont-entregas">12</b></a>
+    <a class="dp-item" href="#rotas" data-vista="rotas" data-icon="rota"><span>Rotas</span><b>3</b></a>
+    <a class="dp-item" href="#frota" data-vista="frota" data-icon="caminhao"><span>Frota</span></a>
+    <a class="dp-item" href="#motoristas" data-vista="motoristas" data-icon="usuarios"><span>Motoristas</span></a>
+    <a class="dp-item" href="#armazens" data-vista="armazens" data-icon="armazem"><span>Armazéns</span></a>
+    <p class="dp-lateral__secao">Análise</p>
+    <a class="dp-item" href="#relatorios" data-vista="relatorios" data-icon="grafico"><span>Relatórios</span></a>
+    <div class="lateral__fim">
+      <a class="dp-item" href="#configuracoes" data-vista="configuracoes" data-icon="ajustes"><span>Configurações</span></a>
+      <a class="dp-item" href="index.html" data-icon="sair"><span>Voltar ao projeto</span></a>
+      <div class="usuario"><span class="dp-avatar">MC</span><div><b>Marina Costa</b><span>Operações · SP Capital</span></div></div>
+    </div>
+  </nav>
+
+  <div class="principal">
+    <header class="topo-app">
+      <button class="dp-icon-btn abrir-menu" type="button" aria-label="Abrir menu" aria-expanded="false" data-icon="menu" id="abrir-menu"></button>
+      <div class="trilha" id="trilha"><span>Operação</span><svg class="dp-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg><b>Painel</b></div>
+      <label class="dp-entrada" data-icon="busca">
+        <span class="sr">Buscar</span>
+        <input id="busca-global" type="search" placeholder="Pedido, cliente ou motorista" autocomplete="off">
+        <kbd class="dp-tecla">/</kbd>
+      </label>
+      <div class="topo-app__acoes">
+        <button class="dp-icon-btn" type="button" aria-label="Notificações, 3 novas" aria-haspopup="true" aria-expanded="false" id="btn-notif" data-icon="sino"><span class="ponto"></span></button>
+        <button class="dp-icon-btn" type="button" data-alternar-tema aria-label="Usar tema escuro"></button>
+        <span class="dp-avatar" aria-hidden="true">MC</span>
+      </div>
+    </header>
+
+    <main class="conteudo" id="conteudo" tabindex="-1">
+      <section class="vista" id="v-painel" aria-labelledby="t-painel"></section>
+      <section class="vista" id="v-entregas" aria-labelledby="t-entregas" hidden></section>
+      <section class="vista" id="v-relatorios" aria-labelledby="t-relatorios" hidden></section>
+      <section class="vista fora" id="v-fora" hidden></section>
+    </main>
+  </div>
+</div>
+
+<div class="veu" id="veu" hidden></div>
+<aside class="gaveta" id="gaveta" role="dialog" aria-modal="true" aria-labelledby="g-titulo" hidden></aside>
+<div class="popover" id="popover" hidden></div>
+<div class="dp-toasts" id="toasts" aria-live="polite"></div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/comum.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

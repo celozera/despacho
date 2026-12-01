@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pesquisa · Despacho</title>
+  <meta name="description" content="Pesquisa simulada do Despacho: entrevistas, observação, questionário, jornada e teste de usabilidade.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/docs.css">
+  <link rel="stylesheet" href="assets/css/pesquisa.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="dp-logo" href="index.html"><svg class="dp-logo__marca" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="4" fill="#ffc629"/><g fill="none" stroke="#16181b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M13 8.5 18.5 5.5 24 8.5v7l-5.5 3-5.5-3z"/><path d="M13 8.5l5.5 3 5.5-3M18.5 11.5v7"/><path d="M4 10h5M2.5 14H9M5 18h4M8 22.5h12"/></g></svg>despacho</a>
+  <nav aria-label="Páginas">
+    <a href="index.html">O projeto</a>
+    <a href="pesquisa.html" aria-current="page">Pesquisa</a>
+    <a href="design-system.html">Design system</a>
+    <a href="prototipo.html">Protótipo</a>
+  </nav>
+  <div class="controles-topo">
+    <div class="dp-segmento" role="radiogroup" aria-label="Tema"><button type="button" role="radio" data-tema="claro">Claro</button><button type="button" role="radio" data-tema="escuro">Escuro</button></div>
+  </div>
+</header>
+
+<main class="pesq" id="conteudo">
+  <section class="abertura" aria-labelledby="t-pesq">
+    <div>
+      <h1 id="t-pesq">Pesquisa simulada</h1>
+      <p>Dados fictícios, criados para estudo de portfólio.</p>
+    </div>
+    <div class="numeros">
+      <div><b>9</b><span>entrevistas</span></div>
+      <div><b>16 h</b><span>observando o despacho</span></div>
+      <div><b>3</b><span>sistemas analisados</span></div>
+      <div><b>52</b><span>respostas de operadores</span></div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-dores">
+    <header>
+      <h2 id="t-dores">Dores por entrevista</h2>
+      <p>5 pessoas que coordenam o despacho (D) e 4 motoristas (M).</p>
+    </header>
+    <div class="grafico">
+      <div class="legenda"><span><i class="ponto sim" aria-hidden="true"></i>citou</span><span><i class="ponto" aria-hidden="true"></i>não citou</span></div>
+      <div id="matriz"></div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-quest">
+    <header>
+      <h2 id="t-quest">Questionário com operadores</h2>
+      <p>52 respostas de transportadoras pequenas e médias.</p>
+    </header>
+    <div class="perguntas" id="questionario"></div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-jorn">
+    <header>
+      <h2 id="t-jorn">Jornada da Marina</h2>
+      <p>Um dia de coordenação, antes do Despacho.</p>
+    </header>
+    <div class="grafico" id="jornada"></div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-teste">
+    <header>
+      <h2 id="t-teste">Teste de usabilidade</h2>
+      <p>Duas rodadas, remotas, com 5 operadores em cada.</p>
+    </header>
+    <div class="grafico">
+      <h3>Tarefas concluídas sem ajuda</h3>
+      <div class="legenda"><span><i class="amostra-cor" style="--c: var(--dp-viz-3)" aria-hidden="true"></i>1ª rodada · wireframes</span><span><i class="amostra-cor" style="--c: var(--dp-viz-1)" aria-hidden="true"></i>2ª rodada · alta fidelidade</span></div>
+      <div class="tarefas" id="tarefas"></div>
+    </div>
+    <div class="grafico">
+      <h3>Nota SUS<small>De 0 a 100. Acima de 80 é excelente.</small></h3>
+      <div id="sus"></div>
+    </div>
+    <p class="nota">Com 5 pessoas por rodada, porcentagem indica tendência, não estatística.</p>
+  </section>
+
+  <section class="secao" aria-labelledby="t-dec">
+    <header><h2 id="t-dec">Do dado à decisão</h2></header>
+    <div class="grafico rolagem"><table class="decisoes" id="decisoes"></table></div>
+  </section>
+</main>
+<footer class="rodape">Despacho é um produto fictício, criado para estudo de portfólio.</footer>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/comum.js"></script>
+<script src="assets/js/pesquisa.js"></script>
+<script>DP.iniciar();</script>
+</body>
+</html>
